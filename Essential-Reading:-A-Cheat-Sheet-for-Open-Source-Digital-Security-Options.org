@@ -23,11 +23,12 @@ Whatsapp stores metadata. This includes information such as usage and log inform
 Signal, however, only stores what it needs for the service to work: keys, phone number and profile information. Signal also only stores IP addresses for as long as it takes to send a message.
 
 Features like disappearing messages, changing security numbers and inability to screenshot or view browser previews make it difficult for intruders to access your sensitive conversations if your phone is stolen or lost.
-Skype / Jitsi Meet
 
 ** Skype versus Jitsi Meet
 
-While Skype revolutionized video-calling (an expensive and low-quality communication method until the mid-2000s) by pioneering a free, good-quality video chat service, there are gaping security issues in its software and how it processes user data.[[https://4djy83s2swr22ty8mwjq954a-wpengine.netdna-ssl.com/wp-content/uploads/2019/01/Skype-versus-Jitsi-336x168.png]]
+While Skype revolutionized video-calling (an expensive and low-quality communication method until the mid-2000s) by pioneering a free, good-quality video chat service, there are gaping security issues in its software and how it processes user data.
+
+[[https://4djy83s2swr22ty8mwjq954a-wpengine.netdna-ssl.com/wp-content/uploads/2019/01/Skype-versus-Jitsi-336x168.png]]
 
 /Skype versus Jitsi Meet/
 
